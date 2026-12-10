@@ -203,7 +203,7 @@ importers:
         version: 1.0.11
       '@vitejs/plugin-vue':
         specifier: 6.0.8
-        version: 6.0.8(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)
+        version: 6.0.8(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)
       '@vue/compiler-sfc':
         specifier: 3.5.42
         version: 3.5.42
@@ -245,22 +245,22 @@ importers:
         version: 1.103.1
       unplugin-icons:
         specifier: 24.0.0
-        version: 24.0.0(@vue/compiler-sfc@3.5.42)(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))
+        version: 24.0.0(@vue/compiler-sfc@3.5.42)(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))
       vite:
         specifier: 8.2.2
-        version: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+        version: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
       vite-plugin-pwa:
         specifier: 2.0.0
-        version: 2.0.0(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(workbox-build@7.4.1(supports-color@8.1.1))(workbox-window@7.4.1)
+        version: 2.0.0(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(workbox-build@7.4.1(supports-color@8.1.1))(workbox-window@7.4.1)
       vite-plugin-vuetify:
         specifier: 2.1.3
-        version: 2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)(vuetify@4.2.0)
+        version: 2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)(vuetify@4.2.0)
       vue:
         specifier: 3.5.42
         version: 3.5.42
       vue-router:
         specifier: 5.3.0
-        version: 5.3.0(@vue/compiler-sfc@3.5.42)(pinia@4.0.3(@vue/devtools-api@8.2.1)(vue@3.5.42))(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)
+        version: 5.3.0(@vue/compiler-sfc@3.5.42)(pinia@4.0.3(@vue/devtools-api@8.2.1)(vue@3.5.42))(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)
       vue-sonner:
         specifier: 2.0.9
         version: 2.0.9
@@ -276,7 +276,7 @@ importers:
         version: 10.0.1(eslint@10.9.1(jiti@2.7.0)(supports-color@8.1.1))
       '@tailwindcss/vite':
         specifier: 4.3.3
-        version: 4.3.3(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))
+        version: 4.3.3(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))
       '@trivago/prettier-plugin-sort-imports':
         specifier: 6.0.2
         version: 6.0.2(@vue/compiler-sfc@3.5.42)(prettier@3.9.6)(supports-color@8.1.1)
@@ -2987,8 +2987,8 @@ packages:
     resolution: {integrity: sha512-G13vtMYPT/J8A4X2SjdtBTphZlrp1gKv6hZiOjw14RCWg6GbHuQBGtjlx75xLbYV/wEc0D7G5K4rxKP/cXk8Bw==}
     engines: {node: '>=10'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -4278,7 +4278,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.1.1
       smob: 1.6.2
-      terser: 5.51.2
+      terser: 5.51.4
     optionalDependencies:
       rollup: 4.63.1
 
@@ -4426,12 +4426,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.3
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.3
 
-  '@tailwindcss/vite@4.3.3(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))':
+  '@tailwindcss/vite@4.3.3(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))':
     dependencies:
       '@tailwindcss/node': 4.3.3
       '@tailwindcss/oxide': 4.3.3
       tailwindcss: 4.3.3
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     dependencies:
@@ -4485,10 +4485,10 @@ snapshots:
 
   '@types/web-bluetooth@0.0.22': {}
 
-  '@vitejs/plugin-vue@6.0.8(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)':
+  '@vitejs/plugin-vue@6.0.8(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)':
     dependencies:
       '@rolldown/pluginutils': 1.0.1
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
       vue: 3.5.42
 
   '@vue-macros/common@3.1.4(vue@3.5.42)':
@@ -6045,7 +6045,7 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.18.0
@@ -6128,13 +6128,13 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unplugin-icons@24.0.0(@vue/compiler-sfc@3.5.42)(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)):
+  unplugin-icons@24.0.0(@vue/compiler-sfc@3.5.42)(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)):
     dependencies:
       '@antfu/install-pkg': 1.1.0
       '@iconify/utils': 3.1.8
       local-pkg: 1.2.1
       obug: 2.2.1
-      unplugin: 3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))
+      unplugin: 3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.42
     transitivePeerDependencies:
@@ -6153,7 +6153,7 @@ snapshots:
       pathe: 2.0.3
       picomatch: 4.0.7
 
-  unplugin@3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)):
+  unplugin@3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       picomatch: 4.0.7
@@ -6161,7 +6161,7 @@ snapshots:
     optionalDependencies:
       rolldown: 1.2.6
       rollup: 4.63.1
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
 
   upath@1.2.0: {}
 
@@ -6181,29 +6181,29 @@ snapshots:
 
   varint@6.0.0: {}
 
-  vite-plugin-pwa@2.0.0(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(workbox-build@7.4.1(supports-color@8.1.1))(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(workbox-build@7.4.1(supports-color@8.1.1))(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
       workbox-build: 7.4.1(supports-color@8.1.1)
       workbox-window: 7.4.1
     transitivePeerDependencies:
       - supports-color
 
-  vite-plugin-vuetify@2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)(vuetify@4.2.0):
+  vite-plugin-vuetify@2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)(vuetify@4.2.0):
     dependencies:
       '@vuetify/loader-shared': 2.1.2(vue@3.5.42)(vuetify@4.2.0)
       debug: 4.4.3(supports-color@8.1.1)
       upath: 2.0.1
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
       vue: 3.5.42
       vuetify: 4.2.0(vite-plugin-vuetify@2.1.3)(vue@3.5.42)
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2):
+  vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6215,7 +6215,7 @@ snapshots:
       jiti: 2.7.0
       sass: 1.103.1
       sass-embedded: 1.103.1
-      terser: 5.51.2
+      terser: 5.51.4
 
   vue-eslint-parser@10.4.1(eslint@10.9.1(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
@@ -6229,7 +6229,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vue-router@5.3.0(@vue/compiler-sfc@3.5.42)(pinia@4.0.3(@vue/devtools-api@8.2.1)(vue@3.5.42))(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42):
+  vue-router@5.3.0(@vue/compiler-sfc@3.5.42)(pinia@4.0.3(@vue/devtools-api@8.2.1)(vue@3.5.42))(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.42)
       '@vue/devtools-api': 8.2.1
@@ -6245,13 +6245,13 @@ snapshots:
       picomatch: 4.0.7
       scule: 1.3.0
       tinyglobby: 0.2.17
-      unplugin: 3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))
+      unplugin: 3.3.0(rolldown@1.2.6)(rollup@4.63.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))
       unplugin-utils: 0.3.2
       vue: 3.5.42
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.42
       pinia: 4.0.3(@vue/devtools-api@8.2.1)(vue@3.5.42)
-      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2)
+      vite: 8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -6277,7 +6277,7 @@ snapshots:
       '@vuetify/v0': 1.2.1(vue@3.5.42)
       vue: 3.5.42
     optionalDependencies:
-      vite-plugin-vuetify: 2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.2))(vue@3.5.42)(vuetify@4.2.0)
+      vite-plugin-vuetify: 2.1.3(supports-color@8.1.1)(vite@8.2.2(jiti@2.7.0)(sass-embedded@1.103.1)(sass@1.103.1)(terser@5.51.4))(vue@3.5.42)(vuetify@4.2.0)
     transitivePeerDependencies:
       - '@adobe/leonardo-contrast-colors'
       - '@ant-design/colors'
