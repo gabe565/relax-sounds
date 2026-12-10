@@ -1,7 +1,9 @@
+FROM --platform=$BUILDPLATFORM ghcr.io/pnpm/pnpm:12.27.0-alpine AS pnpm
+
 FROM --platform=$BUILDPLATFORM node:26-alpine AS frontend-deps
 WORKDIR /app
 
-COPY --from=ghcr.io/pnpm/pnpm:12.27.0-alpine /opt/pnpm /opt/pnpm
+COPY --from=pnpm /opt/pnpm /opt/pnpm
 ENV PATH="/opt/pnpm:$PATH"
 
 COPY frontend/package.json frontend/pnpm-*.yaml frontend/.npmrc ./
