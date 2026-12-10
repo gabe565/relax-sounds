@@ -137,7 +137,7 @@ func (e *Entry) GetSegment(seq uint64) *Segment {
 // WaitSegment returns the segment with the given sequence number, waiting for
 // the producer if it hasn't been encoded yet.
 func (e *Entry) WaitSegment(ctx context.Context, seq uint64) (*Segment, error) {
-	if time.Until(seqStart(seq)) > bufferAhead+SegmentDuration() {
+	if seq > initialSeq(time.Now().Add(bufferAhead+SegmentDuration())) {
 		return nil, ErrSegmentUnavailable
 	}
 	for {

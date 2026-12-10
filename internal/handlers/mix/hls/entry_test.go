@@ -2,6 +2,7 @@ package hls
 
 import (
 	"context"
+	"math"
 	"testing"
 	"time"
 
@@ -77,6 +78,16 @@ func TestWaitSegment(t *testing.T) {
 		seq := initialSeq(time.Now().Add(bufferAhead + 2*SegmentDuration()))
 		_, err := e.WaitSegment(t.Context(), seq)
 		require.ErrorIs(t, err, ErrSegmentUnavailable)
+	})
+
+	t.Run("overflowing seq", func(t *testing.T) {
+		for _, seq := range []uint64{math.MaxUint64, 1 << 63, 1 << 32} {
+			e := newTestEntry(t)
+			ctx, cancel := context.WithTimeout(t.Context(), time.Second)
+			_, err := e.WaitSegment(ctx, seq)
+			cancel()
+			require.ErrorIs(t, err, ErrSegmentUnavailable, "seq %d", seq)
+		}
 	})
 
 	t.Run("entry closed", func(t *testing.T) {
