@@ -42,7 +42,7 @@ RUN --mount=type=cache,target=/root/.cache \
   CGO_ENABLED=1 xx-go build -ldflags='-w -s' -trimpath -tags grpcnotrace
 
 
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 LABEL org.opencontainers.image.source="https://github.com/gabe565/relax-sounds"
 WORKDIR /app
 
